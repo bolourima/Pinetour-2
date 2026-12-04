@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.header {
+  background: rgba(13, 48, 56, 0.9);
+  height: 72px;
+  width: 100%;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-container {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  background-color: #d7ed86;
+  border-radius: 999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #17333a;
+  font-size: 14px;
+}
+
+#pinetour {
+  color: white;
+  font-size: 15px;
+}
+
+#mongolia {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 9px;
+}
+
+.tabs {
+  display: flex;
+  gap: 32px;
+}
+
+.gray-text {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.white-button {
+  border-radius: 999px;
+  padding: 14px 20px;
+  border-width: 0;
+  background-color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.section-three {
+  background-color: #e6f0ef;
+  width: 100%;
+  padding: 115px 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.section-three-container {
+  width: 1216px;
+  background-color: aqua;
+}
+.section-three-text {
+  display: flex;
+  align-items: end;
+  background-color: burlywood;
+  gap: 24px;
+}
+
+.section-three-text-container {
+  width: 716px;
+  background-color: yellow;
+}
+
+.title {
+  color: #236679;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 16.32px; /* 150% */
+  letter-spacing: 1.632px;
+  text-transform: uppercase;
+}
+.big-text {
+  color: #17333a;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 65.92px; /* 103% */
+  letter-spacing: -2.88px;
+  width: 500px;
+}
+
+.description {
+  color: #61757a;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px; /* 175% */
+  letter-spacing: -0.312px;
+  width: 477px;
+}
+
+.section-three-cards {
+  display: flex;
+  gap: 20px;
+  margin-top: 64px;
+  background-color: rgb(255, 171, 171);
+}
+
+.cards-parent {
+  width: 70%;
+}
+
+.card1 {
+  background-color: #987eff;
+  gap: 16px;
+  padding: 28px;
+  display: flex;
+}
+.zurag {
+  background-color: #61757a;
+  height: 620px;
+  width: 380px;
+}
+.number {
+  width: 64px;
+  background-color: rgb(253, 255, 138);
+}
+.texts {
+  background-color: #236679;
+  width: 100%;
+}
